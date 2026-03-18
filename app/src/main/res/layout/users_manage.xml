@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        style="@style/ScreenBackground1">
+
+        <TextView
+            android:id="@+id/txt_username_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="User: John"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            style="@style/TextColor1"
+            android:fontFamily="@font/karlavariablefontwght"/>
+
+        <TextView
+            android:id="@+id/txt_email_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Email: john@example.com"
+            android:textSize="16sp"
+            android:paddingTop="4dp"
+            style="@style/TextColor1"
+            android:fontFamily="@font/karlavariablefontwght"/>
+
+        <TextView
+            android:id="@+id/txt_name_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name: John Doe"
+            android:textSize="16sp"
+            android:paddingTop="4dp"
+            style="@style/TextColor1"
+            android:fontFamily="@font/karlavariablefontwght"/>
+        <TextView
+            android:id="@+id/txt_role_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Role: user"
+            android:textSize="16sp"
+            android:paddingTop="4dp"
+            style="@style/TextColor1"
+            android:fontFamily="@font/karlavariablefontwght"/>
+
+        <TextView
+            android:id="@+id/txt_password_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Password: mypassword123"
+            android:textSize="14sp"
+            android:paddingTop="4dp"
+            style="@style/TextColor1"
+            android:fontFamily="@font/karlavariablefontwght"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:paddingTop="8dp">
+
+            <ImageView
+                android:id="@+id/btnEditUser"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginEnd="12dp"
+                style="@style/Edit" />
+
+            <ImageView
+                android:id="@+id/btnDeleteUser"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                style="@style/Remove" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

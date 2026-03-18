@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:elevation="4dp"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        style="@style/ScreenBackground1">
+
+        <TextView
+            android:id="@+id/popularTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cappuccino"
+            android:fontFamily="@font/karlavariablefontwght"
+            style="@style/TextColor1"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/popularPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="€3.5"
+            android:fontFamily="@font/karlavariablefontwght"
+            style="@style/TextColor4"
+            android:textSize="16sp"/>
+
+        <ImageView
+            android:id="@+id/btnDeleteItemPopular"
+            style="@style/Remove"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="600dp" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

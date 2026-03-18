@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    style="@style/ScreenBackgroundDetail"
+    android:elevation="2dp"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:layout_marginBottom="4dp"
+    android:layout_marginTop="4dp">
+
+    <TextView
+        android:id="@+id/reviewUsername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="User123"
+        style="@style/TextColor1"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <RatingBar
+        android:id="@+id/reviewRatingBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:stepSize="1.0"
+        android:isIndicator="true"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/reviewComment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Awesome coffee!"
+        style="@style/TextColor1"
+        android:layout_marginTop="8dp"
+        android:textSize="14sp" />
+    <TextView
+        android:id="@+id/reviewDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date"
+        android:layout_marginStart="240dp"
+        android:textSize="12sp"
+        style="@style/TextColor4"
+        android:layout_marginTop="4dp"/>
+</LinearLayout>
